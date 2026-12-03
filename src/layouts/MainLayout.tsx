@@ -164,7 +164,6 @@ export default function MainLayout() {
         logo={settings.logo || false}
         layout={settings.layout}
         navTheme="light"
-        fixSiderbar
         fixedHeader
         siderWidth={216}
         siderMenuType="group"
